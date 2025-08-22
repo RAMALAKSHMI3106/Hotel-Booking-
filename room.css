@@ -1,0 +1,85 @@
+.h13{
+    font-size: 3rem;
+    text-align: center;
+} 
+.pa{
+    text-align: center;
+}
+.imm{
+    z-index: 1;
+    height: 20rem;
+    width:23rem;
+    position: relative;
+}
+.immdiv{
+    background-color: black;
+    z-index: 2;
+    margin:1.5rem;
+    color: white;
+    border-radius: 5px;
+    width: 3rem;
+    padding: 1rem;
+    position: absolute;
+}
+
+.paras{
+    text-align: center;
+    
+}
+.icons{
+    display: flex;
+    padding-left: 2rem;
+}
+.ii{
+    padding: 0.5rem;
+}
+.price{
+    display:flex;
+    text-align: center;
+}
+.o{
+    height:4rem;
+    margin:0 3rem 3rem 1rem;
+}
+.ppp{
+    font-size: 2rem;
+    margin-top: 0%;
+    color: brown;
+}
+#ic{
+    font-size: 2rem;
+}
+.c0{
+    display: flex;
+    flex-wrap: wrap;
+    padding: 3rem;
+    
+}
+.c2{
+    padding: 2.5rem;
+    border: 1px solid gray;
+    height:40rem;
+    width:23rem;
+    margin:0.5rem;
+}
+.c3{
+    padding: 2.5rem;
+    border: 1px solid gray;
+    height:40rem;
+    margin:0.5rem;
+    width:23rem;
+}
+.c1{
+    padding: 2.5rem;
+    border: 1px solid gray;
+    height:40rem;
+    margin:0.5rem;
+    width:23rem;
+}
+.h14{
+    color:red;
+}
+.h15{
+    color:gray;
+    font-size: 1rem;
+}

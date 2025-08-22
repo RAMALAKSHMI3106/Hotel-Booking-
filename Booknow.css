@@ -1,0 +1,288 @@
+.header1{
+    display: flex;
+    flex-wrap: wrap;
+    align-items:  center;
+    margin:0 8rem 0 8rem;
+    padding-top: 3rem;
+    
+    
+}
+.container1{
+    background-image: url('room.png');
+    background-size: cover;
+    height:60vh;
+    width:100vw;
+}
+.h1{
+    color:black;
+}
+.fa-hotel{
+    font-size: 3.5rem;
+    color:red;
+}
+.navigation{
+
+    margin-left: 2rem;
+
+}
+.btn-browse{
+    background-color: black;
+    color: white;
+    border-radius: 5px;
+    padding: 1rem;
+    height: 3rem;
+    margin-left: 6rem;
+    width:10rem;
+    
+}
+.btn-browse:hover{
+    background-color: rgb(36, 37, 38);
+}
+.li{
+    padding-left: 2rem;
+    text-decoration: none;
+    color:white;
+    font-weight: 600;
+    font-size: 1rem;
+}
+.h13{
+    font-size: 4rem;
+}
+.container3{
+    
+    text-align: center;
+    margin: 5rem;
+    color:rgb(7, 7, 7);
+}
+.para2{
+    font-size: 1.5rem;
+    color: brown;
+    font-weight: bold;
+}
+.h22{
+    
+    margin-left:9rem ;
+}
+.pppp{
+    font-size: 1.5rem;
+}
+.fa-hotel{
+    font-size: 3.5rem;
+    color:red;
+}
+.header2{
+ text-align: center;
+ margin-top: 6rem;
+ 
+
+}
+.heading1{
+    font-size: 2rem;
+}
+.heading2{
+    font-size: 4rem;
+}
+.p1{
+    color:rgb(82, 84, 84);
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+.heading3{
+    display: flex;
+    padding: 0.5rem;
+    gap: 1rem;
+    height: 6rem;
+    margin:0 19rem 0 20rem;
+    background-color: white;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color:black;
+}
+.red{
+    color: red;
+}
+.guest{
+    display: flex;
+    height:2.5rem;
+    border-radius: 10px;
+    gap: 12px;
+    font-size: 1rem;
+    border: solid  black;
+    background-color: white;
+    font-weight: bold;
+    text-align: center;
+    padding: 1rem;
+    color: black;
+}
+.guest:hover{
+    border:solid black;
+}
+.hb{
+    text-align: center;
+    margin-top: 5rem;
+    color: red;
+}
+.hbb{
+    text-align: center;
+    font-size: 3rem;
+}
+.bp{
+   text-align: center;
+   font-size: 1.7rem; 
+   color: brown;
+}
+#buname,#bemail{
+    width: 24rem;
+    height: 2.5rem;
+    font-size:1rem ;
+    font-weight: bold;
+    text-align: center;
+    padding: 1rem;
+    color: red;
+    border-radius: 10px;
+    
+}
+#datein,#dateout{
+    width: 10rem;
+    height: 2.5rem;
+    font-size:1rem ;
+    font-weight: bold;
+    text-align: center;
+    padding: 1rem;
+    color: red;
+    border-radius: 10px;
+    
+}
+.fa-circle-xmark{
+    float: inline-end;
+    color: black;
+}
+
+#room{
+    display: none;
+    font-size: 1rem;
+    color:black;
+    background-color:rgb(215, 209, 209);
+    border: solid black;
+    border-radius: 10px;
+    margin-top: 12px;
+    text-align:center;
+    padding: 1rem;
+}
+#Rooms{
+    height: 1rem;
+    font-weight: bold;
+    text-align: center;
+    padding: 1rem;
+    width:10rem;
+    color: red;
+    border-radius: 10px;
+}
+
+.btn-book{
+    background-color: black;
+    color: white;
+    border-radius: 5px;
+    padding: 1rem;
+    width: 9rem;
+    font-size: 1rem;
+    margin-top: 2rem;
+
+    
+}
+.adults,.child{
+    width: 6rem;
+    text-align: center;
+    color: red;
+
+}
+#para{
+    font-size: 1.3rem;
+    color:white;
+}
+.pbs{
+    font-size: 1.5rem;
+}
+.div1{
+    display: flex;
+    margin-left: 20rem;
+}
+.d1,.d2{
+    padding:4.5rem;
+}
+
+.footer{
+    margin-top: 10rem;
+    display: flex;
+    flex-wrap:wrap ;
+    background-color: black;
+    color: white;
+}
+.hea{
+    display: flex;
+    align-items:  center;
+    margin:0 8rem 0 8rem;
+    padding-top: 3rem;
+    color: white;
+}
+.flexco{
+    display: flex;
+}
+.i1{
+    width: 40rem;
+    height: 45rem;
+    padding: 0 4rem 4rem 4rem;
+}
+.divd{
+   margin-top: 5em;
+}
+.t1{
+   border:none;
+   border-bottom: solid grey;
+   padding: 2rem;
+   width: 35rem;
+   text-align: start;
+   font-weight: bold;
+   font-size: 1.5rem;
+   color: brown;
+}
+.bt{
+    background-color: black;
+    color: white;
+    border-radius: 5px;
+    padding: 1rem;
+    width: 15rem;
+    font-size: 1rem;
+     margin-top: 2rem;
+}
+
+#phe{
+    text-align: center;
+    color: red;
+    font-size: 3rem;
+}
+.col{
+    text-align: start;
+   
+}
+.col1{
+    color: rgb(165, 19, 19);
+    font-size: 1rem;
+    padding: 0.5rem;
+}
+.col2{
+    font-size: 1rem;
+    padding: 0.5rem;
+}
+.btns{
+    background-color:black;
+    color:white;
+    border-radius: 5px;
+    padding: 1rem;
+    width: 9rem;
+    font-size: 1rem;
+    margin-top: 2rem;
+}
+.btns:hover{
+    background-color: rgb(54, 55, 56);
+}

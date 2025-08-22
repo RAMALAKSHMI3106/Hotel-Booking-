@@ -1,0 +1,25 @@
+.container5{
+    color: white;
+    text-align: center;
+    background-color: black;
+    padding: 4rem;
+}
+.c52{
+    display: flex;
+    padding-top: 2rem;
+    
+}
+.c521{
+    color: rgb(232, 227, 227)
+}
+.c522{
+  padding: 1.5rem;
+  text-align: justify;
+  font-size: 1.5rem;
+}
+.imm{
+    z-index: 1;
+    height: 20rem;
+    width:23rem;
+    position: relative;
+}

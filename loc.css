@@ -1,0 +1,68 @@
+.container6{
+    display: flex;
+    flex-wrap: wrap;
+    padding: 3rem;
+}
+.s1{
+    background-image: url('https://darrelhotels.com/wp-content/uploads/2024/10/spacious-bathroom-with-mosaic-patterns-2023-11-27-05-16-17-utc.jpg');
+    background-size:cover ;
+    background-repeat:no-repeat;
+    height:33rem;
+    width: 19rem;
+    margin: 1rem;
+}
+.s2{
+   background-image: url('https://darrelhotels.com/wp-content/uploads/2024/10/narrow-bathroom-with-glass-wall-near-bedroom-2023-11-27-05-03-37-utc.jpg');
+   background-size:cover ;
+    background-repeat:no-repeat;
+    height:33rem;
+    width: 19rem;
+    margin: 1rem;
+}
+.s3{
+    background-image: url('https://darrelhotels.com/wp-content/uploads/2024/10/luxury-private-lobby-in-a-hotel-entrance-and-rece-2023-11-27-05-36-55-utc.jpg');
+    background-size:cover ;
+    background-repeat:no-repeat;
+    height:33rem;
+    width: 19rem;
+    margin: 1rem;
+    
+
+}
+.s4{
+    background-image: url('https://darrelhotels.com/wp-content/uploads/2024/10/3d-rendering-modern-dining-room-and-living-room-wi-2023-11-27-04-50-09-utc.jpg');
+    background-size:cover ;
+    background-repeat:no-repeat;
+    height:33rem;
+    width: 19rem;
+    margin: 1rem;
+
+}
+.s5{
+    background-image: url('https://darrelhotels.com/wp-content/uploads/2024/10/bellhop-in-traditional-uniform-is-carrying-a-cart-2023-11-27-04-53-16-utc.jpg');
+    background-size:cover ;
+    background-repeat:no-repeat;
+     height: 50rem;
+     margin: 0 2rem 2rem 2rem;
+}
+.c71{
+    text-align: center;
+    font-size: 2rem;
+    padding-top: 1rem;
+}
+.p11{
+    font-size: 1.5rem;
+   margin-top: 25rem;
+   color: white;
+   padding: 1rem;
+   font-weight: bold;
+   font-style: italic;
+}
+.p12{
+    font-size: 3rem;
+    padding: 5rem;
+    text-align: center;
+    color: white;
+    font-weight: bold;
+   font-style: italic;
+}

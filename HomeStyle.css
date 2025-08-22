@@ -1,0 +1,414 @@
+.header1{
+    display: flex;
+    flex-wrap: wrap;
+    align-items:  center;
+    margin:0 8rem 0 8rem;
+    padding-top: 3rem;
+    
+}
+.h1{
+    color:black;
+}
+.navigation{
+
+    margin-left: 2rem;
+
+}
+.li{
+    padding-left: 2rem;
+    text-decoration: none;
+    color:white;
+    font-weight: 600;
+    font-size: 1rem;
+}
+.btn-browse{
+    background-color: black;
+    color: white;
+    border-radius: 5px;
+    padding: 1rem;
+    height: 3rem;
+    margin-left: 3rem;
+    
+}
+
+.btn-browse:hover{
+    background-color: rgb(36, 37, 38);
+}
+.container1{
+    background-image: url('https://darrelhotels.com/wp-content/uploads/2024/10/beautiful-outdoor-scene-featuring-a-swimming-pool-2023-11-27-05-33-14-utc-1-1.jpg');
+    width:100vw;
+    background-repeat:no-repeat;
+    background-size: cover;
+    height: 1000px;
+    margin: 0%;
+    
+
+}
+.fa-hotel{
+    font-size: 3.5rem;
+    color:red;
+}
+.header2{
+ text-align: center;
+ margin-top: 6rem;
+ 
+
+}
+.heading1{
+    font-size: 2rem;
+}
+.heading2{
+    font-size: 4rem;
+}
+.p1{
+    color:rgb(82, 84, 84);
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+.heading3{
+    display: flex;
+    padding: 1rem;
+    gap: 1rem;
+    height: 6rem;
+    margin:0 19rem 0 20rem;
+    background-color: white;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color:black;
+}
+.red{
+    color: red;
+}
+.guest{
+    display: flex;
+    height:2.5rem;
+    border-radius: 10px;
+    gap: 12px;
+    font-size: 1rem;
+    border: solid  black;
+    background-color: white;
+    font-weight: bold;
+    text-align: center;
+    padding: 1rem;
+    color: black;
+}
+.guest:hover{
+    border:solid black;
+}
+
+#datein,#dateout{
+    width: 10rem;
+    height: 2.5rem;
+    font-size:1rem ;
+    font-weight: bold;
+    text-align: center;
+    padding: 1rem;
+    color: red;
+    border-radius: 10px;
+    
+}
+.fa-circle-xmark{
+    float: inline-end;
+}
+#room{
+    display: none;
+    font-size: 1rem;
+    background-color: white;
+    border: solid white;
+    border-radius: 10px;
+    margin-top: 12px;
+    text-align:center;
+    padding: 1rem;
+}
+#Rooms{
+    height: 1rem;
+    font-weight: bold;
+    text-align: center;
+    padding: 1rem;
+    width:10rem;
+    color: red;
+    border-radius: 10px;
+}
+
+.btn-book{
+    background-color: black;
+    color: white;
+    border-radius: 5px;
+    padding: 1rem;
+    width: 9rem;
+    font-size: 1rem;
+    margin-top: 2rem;
+
+    
+}
+.adults,.child{
+    width: 6rem;
+    text-align: center;
+    color: red;
+
+}
+#para{
+    font-size: 1.3rem;
+    color:white;
+}
+.fa-star,.fa-star-half{
+    color:gold;
+}
+.container2{
+   display: flex;
+   margin: 7rem;
+   flex-wrap: wrap;
+
+}
+.imge{
+    z-index: 1;
+    position: absolute;
+    height:50rem;
+    width:50rem;
+    
+}
+.black-box{
+    z-index: 2;
+    position: relative;
+    background-color: black;
+    color: white;
+    padding: 2rem;
+    height:35rem;
+    margin:4rem 0 2rem 40rem;
+    width:40rem;
+}
+.h11{
+    font-size: 3rem;
+    text-align: justify;
+}
+.h12{
+    font-size: 1.5rem;
+}
+.header3{
+    display: flex;
+    
+}
+.fa-check-circle{
+    padding: 10px;
+    color: white;
+}
+.s{
+    font-family: 'Times New Roman';
+    font-size: 1.3rem;
+
+}
+.btn{
+    background-color:white;
+    color: black;
+    border-radius: 5px;
+    padding: 1rem;
+    width: 9rem;
+    font-weight: bold;
+    font-size: 1rem;
+    margin-top: 2rem;
+}
+.btn:hover{
+    background-color: rgb(54, 55, 56);
+}
+
+.h13{
+    font-size: 3rem;
+    text-align: center;
+} 
+.pa{
+    text-align: center;
+}
+.imm{
+    z-index: 1;
+    height: 20rem;
+    width:23rem;
+    position: relative;
+}
+.immdiv{
+    background-color: black;
+    z-index: 2;
+    margin:1.5rem;
+    color: white;
+    border-radius: 5px;
+    width: 3rem;
+    padding: 1rem;
+    position: absolute;
+}
+
+.paras{
+    text-align: center;
+    
+}
+.icons{
+    display: flex;
+    padding-left: 2rem;
+}
+.ii{
+    padding: 0.5rem;
+}
+.price{
+    display:flex;
+    text-align: center;
+}
+.o{
+    height:4rem;
+    margin:0 3rem 3rem 1rem;
+}
+.ppp{
+    font-size: 2rem;
+    margin-top: 0%;
+    color: brown;
+}
+#ic{
+    font-size: 2rem;
+}
+.c0{
+    display: flex;
+    flex-wrap: wrap;
+    padding: 3rem;
+    
+}
+.c2{
+    padding: 2.5rem;
+    border: 1px solid gray;
+    height:40rem;
+    width:23rem;
+    margin:0.5rem;
+}
+.c3{
+    padding: 2.5rem;
+    border: 1px solid gray;
+    height:40rem;
+    margin:0.5rem;
+    width:23rem;
+}
+.c1{
+    padding: 2.5rem;
+    border: 1px solid gray;
+    height:40rem;
+    margin:0.5rem;
+    width:23rem;
+}
+.h14{
+    color:red;
+}
+.h15{
+    color:gray;
+    font-size: 1rem;
+}
+.container5{
+    color: white;
+    text-align: center;
+    background-color: black;
+    padding: 4rem;
+}
+.c52{
+    display: flex;
+    padding-top: 2rem;
+    
+}
+.c521{
+    color: rgb(232, 227, 227)
+}
+.c522{
+  padding: 1.5rem;
+  text-align: justify;
+  font-size: 1.5rem;
+}
+.container6{
+    display: flex;
+    flex-wrap: wrap;
+    padding: 3rem;
+}
+.s1{
+    background-image: url('https://darrelhotels.com/wp-content/uploads/2024/10/spacious-bathroom-with-mosaic-patterns-2023-11-27-05-16-17-utc.jpg');
+    background-size:cover ;
+    background-repeat:no-repeat;
+    height:33rem;
+    width: 19rem;
+    margin: 1rem;
+}
+.s2{
+   background-image: url('https://darrelhotels.com/wp-content/uploads/2024/10/narrow-bathroom-with-glass-wall-near-bedroom-2023-11-27-05-03-37-utc.jpg');
+   background-size:cover ;
+    background-repeat:no-repeat;
+    height:33rem;
+    width: 19rem;
+    margin: 1rem;
+}
+.s3{
+    background-image: url('https://darrelhotels.com/wp-content/uploads/2024/10/luxury-private-lobby-in-a-hotel-entrance-and-rece-2023-11-27-05-36-55-utc.jpg');
+    background-size:cover ;
+    background-repeat:no-repeat;
+    height:33rem;
+    width: 19rem;
+    margin: 1rem;
+    
+
+}
+.s4{
+    background-image: url('https://darrelhotels.com/wp-content/uploads/2024/10/3d-rendering-modern-dining-room-and-living-room-wi-2023-11-27-04-50-09-utc.jpg');
+    background-size:cover ;
+    background-repeat:no-repeat;
+    height:33rem;
+    width: 19rem;
+    margin: 1rem;
+
+}
+.s5{
+    background-image: url('https://darrelhotels.com/wp-content/uploads/2024/10/bellhop-in-traditional-uniform-is-carrying-a-cart-2023-11-27-04-53-16-utc.jpg');
+    background-size:cover ;
+    background-repeat:no-repeat;
+     height: 50rem;
+     margin: 0 2rem 2rem 2rem;
+}
+.c71{
+    text-align: center;
+    font-size: 2rem;
+    padding-top: 1rem;
+}
+.p11{
+    font-size: 1.5rem;
+   margin-top: 25rem;
+   color: white;
+   padding: 1rem;
+   font-weight: bold;
+   font-style: italic;
+}
+.p12{
+    font-size: 3rem;
+    padding: 5rem;
+    text-align: center;
+    color: white;
+    font-weight: bold;
+   font-style: italic;
+}
+.h22{
+    
+    margin-left:9rem ;
+}
+.pppp{
+    font-size: 1.5rem;
+}
+.div1{
+    display: flex;
+    margin-left: 20rem;
+}
+.d1,.d2{
+    padding:4.5rem;
+}
+
+.footer{
+    margin-top: 10rem;
+    display: flex;
+    flex-wrap:wrap ;
+    background-color: black;
+    color: white;
+}
+.hea{
+    display: flex;
+    align-items:  center;
+    margin:0 8rem 0 8rem;
+    padding-top: 3rem;
+    color: white;
+}

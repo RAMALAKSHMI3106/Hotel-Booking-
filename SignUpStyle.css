@@ -1,0 +1,165 @@
+.header1{
+    display: flex;
+    flex-wrap: wrap;
+    align-items:  center;
+    margin:0 8rem 0 8rem;
+    padding-top: 3rem;
+    
+    
+}
+.h1{
+    color:black;
+}
+.navigation{
+
+    margin-left: 2rem;
+
+}
+.btn-browse{
+    background-color: black;
+    color: white;
+    border-radius: 5px;
+    padding: 1rem;
+    height: 3rem;
+    margin-left: 6rem;
+    width:10rem;
+    
+}
+.btn-browse:hover{
+    background-color: rgb(36, 37, 38);
+}
+.li{
+    padding-left: 2rem;
+    text-decoration: none;
+    color:white;
+    font-weight: 600;
+    font-size: 1rem;
+}
+.container2{
+   display: flex;
+   margin: 7rem;
+   flex-wrap: wrap;
+
+}
+.h13{
+    font-size: 4rem;
+}
+.container3{
+    
+    text-align: center;
+    margin: 5rem;
+    color:rgb(7, 7, 7);
+}
+.para2{
+    font-size: 1.5rem;
+    color: brown;
+    font-weight: bold;
+}
+.container1{
+    background-image: url('room.png');
+    background-size: cover;
+    height:60vh;
+    width:100vw;
+}
+.imge{
+    z-index: 1;
+    position: absolute;
+    height:50rem;
+    width:50rem;
+    
+}
+.black-box{
+    z-index: 2;
+    position: relative;
+    background-color: rgba(136, 137, 135, 0.584);
+    
+
+    color:black;
+    padding: 2rem;
+    height:35rem;
+    margin:4rem 0 2rem 40rem;
+    width:40rem;
+}
+.h11{
+    font-size: 3rem;
+    color: red;
+    text-align: center;
+
+
+}
+.form{
+    padding:0 3rem 0 3rem;
+    
+}
+.fa-hotel{
+    font-size: 3.5rem;
+    color:red;
+}
+.label{
+    font-size: 1.3rem;
+    color: white;
+}
+.a{
+    width: 20rem;
+    height: 2rem;
+    background-color:  rgba(136, 137, 135, 0.584);
+    border:none;
+    border-bottom: 1px solid gray;
+    
+}
+.rows{
+   
+    padding: 10px;
+}
+.btn{
+    background-color:black;
+    color:white;
+    border-radius: 5px;
+    padding: 1rem;
+    width: 9rem;
+    font-size: 1rem;
+    margin-top: 2rem;
+}
+.btn:hover{
+    background-color: rgb(54, 55, 56);
+}
+.h22{
+    
+    margin-left:9rem ;
+}
+.pppp{
+    font-size: 1.5rem;
+}
+.div1{
+    display: flex;
+    margin-left: 20rem;
+}
+.d1,.d2{
+    padding:4.5rem;
+}
+
+.footer{
+    margin-top: 10rem;
+    display: flex;
+    flex-wrap:wrap ;
+    background-color: black;
+    color: white;
+}
+.hea{
+    display: flex;
+    align-items:  center;
+    margin:0 8rem 0 8rem;
+    padding-top: 3rem;
+    color: white;
+}
+.account{
+    text-decoration: none;
+    color:red;
+    font-size: 1.2rem;
+}
+.demo{
+    text-align: center;
+}
+.fa-circle-xmark{
+    float: inline-end;
+}
